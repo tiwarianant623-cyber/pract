@@ -1,0 +1,9 @@
+# Create a README
+echo "# Practice Project
+
+This is my first practice project." > README.md
+
+# Add the files
+git add README.md
+git commit -m "Initial commit"
+git push -u origin main
